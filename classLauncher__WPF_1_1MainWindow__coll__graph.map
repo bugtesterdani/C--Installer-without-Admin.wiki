@@ -1,0 +1,7 @@
+<map id="Launcher_WPF.MainWindow" name="Launcher_WPF.MainWindow">
+<area shape="rect" id="Node000001" title="Interaction logic for MainWindow.xaml." alt="" coords="15,93,217,119"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,80,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="63,39,108,91,104,95,59,43"/>
+<area shape="rect" id="Node000003" href="$classLauncher__WPF_1_1Updater.html" title="Verwalter für Updates, Verifikation und Fallback&#45;Startlogik im A/B&#45;Schema für die WPF&#45;Variante." alt="" coords="104,5,275,31"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="173,43,128,95,124,91,169,39"/>
+</map>
